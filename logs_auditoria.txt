@@ -1,0 +1,29 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< org.example:Projeto_GreenCloud >-------------------
+[INFO] Building Projeto_GreenCloud 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ Projeto_GreenCloud ---
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ Projeto_GreenCloud ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug target 25] to target\classes
+[INFO] 
+[INFO] --- exec:3.6.3:java (default-cli) @ Projeto_GreenCloud ---
+=== MOTOR DE ANÁLISE DE SENSIBILIDADE ===
+Restrições Físicas: Congestionamento MEDIO | Padrão: ESTAVEL
+Velocidade Atual da Rede: 855 MBps
+Hora exata da falha de hardware: 5,44s
+---------------------------------------------------------
+[0.00s] Servidor Primário a processar (Sem IA)...
+[5.44s] [EXPLOSÃO] O servidor colapsou!
+>> FATAL: SLA violado.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.656 s
+[INFO] Finished at: 2026-06-04T19:34:43+01:00
+[INFO] ------------------------------------------------------------------------

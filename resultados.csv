@@ -1,0 +1,2 @@
+TempoExecucao,EnergiaDesperdicada,StatusSLA,Estrategia,MigrationCount,NetworkOverhead,Downtime,OverheadAlgoritmoMs,FalsosPositivos,VelocidadeRede
+5.44,2448.07,FAILED,BASELINE,1,3500.00,0.00,0.50,0,855.46
